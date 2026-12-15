@@ -1,0 +1,16 @@
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\bin\Debug\net10.0\TH2.exe
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\bin\Debug\net10.0\TH2.deps.json
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\bin\Debug\net10.0\TH2.runtimeconfig.json
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\bin\Debug\net10.0\TH2.runtimeconfig.dev.json
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\bin\Debug\net10.0\TH2.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\bin\Debug\net10.0\TH2.pdb
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.AssemblyInfoInputs.cache
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.AssemblyInfo.cs
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.csproj.CoreCompileInputs.cache
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\refint\TH2.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.pdb
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.genruntimeconfig.cache
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\ref\TH2.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH2\TH2\obj\Debug\net10.0\TH2.csproj.Up2Date
