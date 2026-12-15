@@ -1,0 +1,16 @@
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\bin\Debug\net10.0\TH3.exe
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\bin\Debug\net10.0\TH3.deps.json
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\bin\Debug\net10.0\TH3.runtimeconfig.json
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\bin\Debug\net10.0\TH3.runtimeconfig.dev.json
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\bin\Debug\net10.0\TH3.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\bin\Debug\net10.0\TH3.pdb
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.AssemblyInfoInputs.cache
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.AssemblyInfo.cs
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.csproj.CoreCompileInputs.cache
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\refint\TH3.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.pdb
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.genruntimeconfig.cache
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\ref\TH3.dll
+C:\Users\This PC\OneDrive\Dokumenty\năm 2\OOP\TH3\TH3\obj\Debug\net10.0\TH3.csproj.Up2Date

@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\This PC\\OneDrive\\Dokumenty\\n\u0103m 2\\OOP\\TH3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7C8290B-D0A2-49A1-BD68-755DD2B78093}|TH3\\TH3.csproj|c:\\users\\this pc\\onedrive\\dokumenty\\n\u0103m 2\\oop\\th3\\th3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7C8290B-D0A2-49A1-BD68-755DD2B78093}|TH3\\TH3.csproj|solutionrelative:th3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\This PC\\OneDrive\\Dokumenty\\n\u0103m 2\\OOP\\TH3\\TH3\\Program.cs",
+              "RelativeDocumentMoniker": "TH3\\Program.cs",
+              "ToolTip": "C:\\Users\\This PC\\OneDrive\\Dokumenty\\n\u0103m 2\\OOP\\TH3\\TH3\\Program.cs",
+              "RelativeToolTip": "TH3\\Program.cs",
+              "ViewState": "AgIAABwCAAAAAAAAAAAuwDoCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T06:04:04.081Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
